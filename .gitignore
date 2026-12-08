@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.pem
+*.key
+
+# Python / Virtualenv / Pytest
+.venv/
+backend/.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Node / Frontend Build
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Runtime SQLite Databases & Uploaded / Captured Artifacts
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backend/uploads/
+evidence_screenshots/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
